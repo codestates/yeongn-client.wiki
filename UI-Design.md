@@ -12,13 +12,13 @@
 <img src="https://i.imgur.com/W0ib6g6.png" title="source: imgur.com" width="500"/>
 
 ## Appraisal & Shop All List
-<img src="https://i.imgur.com/jOqgjXu.jpg" title="source: imgur.com" width="500"/>
+<img src="https://i.imgur.com/Fpjka2a.png" title="source: imgur.com" width="500"/>
 
 ## Appraisal & Shop Content
 <img src="https://i.imgur.com/Dbshdvh.png" title="source: imgur.com" width="500"/>
 
 ## Register
-<img src="https://i.imgur.com/Ct4nDvC.png" title="source: imgur.com" width="500"/>
+<img src="https://i.imgur.com/6z9hLry.png" title="source: imgur.com" width="500"/>
 
 ## Search
 <img src="https://i.imgur.com/kT5U7ev.png" title="source: imgur.com" width="500"/>
