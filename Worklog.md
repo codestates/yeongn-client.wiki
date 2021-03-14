@@ -85,7 +85,7 @@
 
 - <strong>Position : BackEnd</strong>
 
-- <strong>Stack: Nestjs, fastify, CircleCI Typeorm, Nginx, Docker, Elastic beanstalk, Elastic cache, RDS, Redis, Mysql
+- <strong>Stack: Nestjs, fastify, CircleCI, Typeorm, Nginx, Docker, Elastic beanstalk, Elastic cache, RDS, Redis, Mysql
  </strong>
 
 <ul>
@@ -136,7 +136,7 @@
 
 - <strong>Position : BackEnd</strong>
 
-- <strong>Stack: Nestjs, fastify, CircleCI typeorm, nginx, Docker, elastic beanstalk, elastic cache, RDS, redis, mysql
+- <strong>Stack: Nestjs, fastify, CircleCI, typeorm, nginx, Docker, elastic beanstalk, elastic cache, RDS, redis, mysql
  </strong>
 
 <ul>
