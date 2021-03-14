@@ -1,6 +1,6 @@
 ## 메인 페이지
 <details>
-<summary>메인 페이지</summary>
+<summary>메인 페이지 수정필요</summary>
 <div markdown="1">       
 <img src="https://i.imgur.com/ozssra5.gif" title="source: imgur.com" width="500"/>
 </div>
@@ -29,14 +29,14 @@
 ## 감정소
 <div>
 <details>
-<summary>감정소 페이지</summary>
+<summary>감정소 페이지 수정필요</summary>
 <div markdown="1">       
 <img src="https://i.imgur.com/4Cwi9jz.gif" title="source: imgur.com" width="500"/>
 </div>
 </details>
 
 <details>
-<summary>감정소 리스트 더보기</summary>
+<summary>감정소 리스트 더보기 수정필요</summary>
 <div markdown="2">       
 <img src="https://i.imgur.com/C7eZYTv.gif" title="source: imgur.com" width="500"/>
 </div>
@@ -79,10 +79,9 @@
 </div>
 
 ## 상점
-[img]https://i.imgur.com/LlljpaQ.gif[/img]
 
 <details>
-<summary>상점 페이지</summary>
+<summary>상점 페이지 수정필요</summary>
 <div markdown="1">       
 <img src="https://i.imgur.com/LlljpaQ.gif" title="source: imgur.com" width="500"/>
 </div>
@@ -97,23 +96,103 @@
 </details>
 
 <details>
-<summary>상점 리스트 카테고리</summary>
-<div markdown="2">       
-<img src="https://i.imgur.com/wrTlM19.gif" title="source: imgur.com" width="500"/>
+<summary>상점 리스트 더보기 수정필요</summary>
+<div markdown="3">       
+<img src="https://i.imgur.com/861jTmw.gif" title="source: imgur.com" width="500"/>
 </div>
 </details>
 
 <details>
-<summary>상점 리스트 카테고리</summary>
-<div markdown="2">       
-<img src="https://i.imgur.com/wrTlM19.gif" title="source: imgur.com" width="500"/>
+<summary>상점 구매하기</summary>
+<div markdown="4">       
+<img src="https://i.imgur.com/hDDkKIC.gif" title="source: imgur.com" width="500"/>
 </div>
 </details>
 
 <details>
-<summary>상점 리스트 카테고리</summary>
-<div markdown="2">       
-<img src="https://i.imgur.com/wrTlM19.gif" title="source: imgur.com" width="500"/>
+<summary>상점 글 작성 수정필요</summary>
+<div markdown="5">       
+<img src="https://i.imgur.com/nbqVhtZ.gif" title="source: imgur.com" width="500"/>
 </div>
 </details>
 
+<details>
+<summary>상점 글 삭제</summary>
+<div markdown="6">       
+<img src="https://i.imgur.com/px5d3yH.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>상점 글 수정</summary>
+<div markdown="7">       
+<img src="https://i.imgur.com/YsmXHB1.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+## 마이페이지
+<div>
+<details>
+<summary>마이페이지 수정필요</summary>
+<div markdown="1">       
+<img src="https://i.imgur.com/4Cwi9jz.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>마이페이지 닉네임 변경</summary>
+<div markdown="2">       
+<img src="https://i.imgur.com/Io8aB19.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>마이페이지 바로가기 버튼</summary>
+<div markdown="3">       
+<img src="https://i.imgur.com/V2yIn0F.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>마이페이지 더보기 수정필요</summary>
+<div markdown="4">       
+<img src="https://i.imgur.com/9knWCrJ.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>마이페이지 회원탈퇴</summary>
+<div markdown="5">       
+<img src="]https://i.imgur.com/uTOSfla.gif"title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+## 댓글, 써치
+<div>
+<details>
+<summary>댓글 작성</summary>
+<div markdown="1">       
+<img src="https://i.imgur.com/x8hkgPo.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>댓글 삭제</summary>
+<div markdown="2">       
+<img src="https://i.imgur.com/2tjtaV0.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary댓글 수정</summary>
+<div markdown="3">       
+<img src="https://i.imgur.com/wDsS8jy.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>써치</summary>
+<div markdown="4">       
+<img src="https://i.imgur.com/cDpyFll.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
