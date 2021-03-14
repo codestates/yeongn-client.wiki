@@ -19,7 +19,7 @@
       <li><a href="https://github.com/codestates/yeongn-client/wiki/Wireframe">Wireframe</a></li>
       <li><a href="https://github.com/codestates/yeongn-client/wiki/DB-Schema">DB Schema</a></li>
 <li><a href="https://github.com/codestates/yeongn-client/wiki/UI-Design">UI Design</a></li>
-      <li><a href="https://github.com/codestates/yeongn-client/wiki/API-Documents">API Documents</a></li>
+      
 <li><a href="https://github.com/codestates/yeongn-client/wiki/Final-Web-View">Final Web View</a></li>
     </ul>
   </li>
