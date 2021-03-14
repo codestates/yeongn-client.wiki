@@ -1,10 +1,8 @@
 ## 메인 페이지
-
-<div>
 <details>
 <summary>메인 페이지</summary>
 <div markdown="1">       
-<img src="https://i.imgur.com/MyFU5yO.gif" title="source: imgur.com" width="500"/>
+<img src="https://i.imgur.com/ozssra5.gif" title="source: imgur.com" width="500"/>
 </div>
 </details>
 <details>
@@ -26,10 +24,6 @@
 </div>
 </details>
 
-
-
-
-</div>
 
 
 ## 감정소
@@ -83,4 +77,43 @@
 </div>
 </details>
 </div>
+
+## 상점
+[img]https://i.imgur.com/LlljpaQ.gif[/img]
+
+<details>
+<summary>상점 페이지</summary>
+<div markdown="1">       
+<img src="https://i.imgur.com/LlljpaQ.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+
+<details>
+<summary>상점 리스트 카테고리</summary>
+<div markdown="2">       
+<img src="https://i.imgur.com/wrTlM19.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>상점 리스트 카테고리</summary>
+<div markdown="2">       
+<img src="https://i.imgur.com/wrTlM19.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>상점 리스트 카테고리</summary>
+<div markdown="2">       
+<img src="https://i.imgur.com/wrTlM19.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
+
+<details>
+<summary>상점 리스트 카테고리</summary>
+<div markdown="2">       
+<img src="https://i.imgur.com/wrTlM19.gif" title="source: imgur.com" width="500"/>
+</div>
+</details>
 
