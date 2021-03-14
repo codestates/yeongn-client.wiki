@@ -1,4 +1,4 @@
-## 메인 페이지
+## ✅ 메인 페이지
 <details>
 <summary>메인 페이지 수정필요</summary>
 <div markdown="1">       
@@ -26,7 +26,7 @@
 
 
 
-## 감정소
+## ✅  감정소
 <div>
 <details>
 <summary>감정소 페이지 수정필요</summary>
@@ -78,7 +78,7 @@
 </details>
 </div>
 
-## 상점
+## ✅ 상점
 
 <details>
 <summary>상점 페이지 수정필요</summary>
@@ -130,7 +130,7 @@
 </div>
 </details>
 
-## 마이페이지
+## ✅ 마이페이지
 <div>
 <details>
 <summary>마이페이지 수정필요</summary>
@@ -167,7 +167,7 @@
 </div>
 </details>
 
-## 댓글, 써치
+## ✅ 댓글, 써치
 <div>
 <details>
 <summary>댓글 작성</summary>
