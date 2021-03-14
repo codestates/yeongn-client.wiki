@@ -184,7 +184,7 @@
 </details>
 
 <details>
-<summary댓글 수정</summary>
+<summary>댓글 수정</summary>
 <div markdown="3">       
 <img src="https://i.imgur.com/wDsS8jy.gif" title="source: imgur.com" width="500"/>
 </div>
