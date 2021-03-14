@@ -3,7 +3,7 @@
 # LOGO
 
 <img src="https://i.imgur.com/VDbXnS3.gif" title="source: imgur.com" width="350"/>
-
+<br>
 <img src="https://i.imgur.com/TKzYbDG.png" title="source: imgur.com" width= "350"/>
 
 # About
