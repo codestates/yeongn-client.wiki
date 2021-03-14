@@ -15,41 +15,7 @@
 - <a href="https://github.com/lovvp">![](https://img.shields.io/badge/github-%EA%B9%80%EC%B0%BD%EB%AF%BC-002171?style=for-the-badge&logo=github)</a>
 
 - <strong>Position : FrontEnd, 팀장 ☠️</strong>
-<details>
-<summary>김제현</summary>
-<div markdown="4">       
 
-
-- <a href="https://github.com/chiemsee30">![](https://img.shields.io/badge/github-%EA%B9%80%EC%A0%9C%ED%98%84-81d4fa?style=for-the-badge&logo=github)</a>
-
-- <strong>Position : BackEnd</strong>
-
-- <strong>Stack: Nestjs, fastify, CircleCI typeorm, nginx, Docker, elastic beanstalk, elastic cache, RDS, redis, mysql
- </strong>
-
-<ul>
-	<li><strong>Contribution</strong></li>
-<br>	
-<ul>
-  <li>프로젝트 아이디어 주제 구상 
-</li>
-  <li>multer 모듈에 대해 조사
-</li>
-  <li>상점 댓글 등록 기능  
-</li>
-  <li>상점 댓글 수정 기능
-</li>
-  <li>상점 댓글 삭제 기능
-</li>
-  <li>유저 탈퇴 기능 
-</li>
-  <li>상점 글 수정 기능
-</li>
-  <li>상점 글 삭제 기능</li>
-	</ul>
-</ul>
-</div>
-</details>
 - <strong>Stack : React, React-Hooks, Typescript </strong>
 
 <ul>
