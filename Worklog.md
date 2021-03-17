@@ -118,7 +118,7 @@
 </li>
   <li>nginx를활용해 컨테이너간 프록시구성(서버:'/api', 클라이언트:'/')
 </li>
-  <li>elastic cache 클러스터 생성 및 서버와 연결
+  <li>elastiCache 클러스터 생성 및 서버와 연결
 </li>
   <li>Elastic Beanstalk 를 통한 배포(CircleCI를통해 서브받은 파일을 토대로 컨테이너 실행)</li>
 	</ul>
